@@ -1,37 +1,30 @@
 # Hi there, I'm Taofeek Oyetunji 👋
 
-**Backend Software Engineer | Technical Educator | Founder @ Logixia Academy**
+**Backend Developer | Technical Educator | Founder @ Logixia Academy**
 
-I build high-performance REST APIs, real-time WebSocket infrastructure, and developer tools using **Golang**, **Python**, and **PostgreSQL**. Focused on system design, database query optimization, and client-side execution environments (Wasm/Pyodide).
+I build reliable REST APIs, real-time WebSocket/WebRTC backends, and interactive developer tools using **Python (FastAPI)**, **PostgreSQL**, and **Go**. Focused on backend architecture, database design, self-hosted Linux infrastructure, and browser-based execution environments (Wasm/Pyodide).
 
 ---
 
 ### 💻 Technical Stack
 
-* **Languages:** Golang, Python, JavaScript (ES6+), SQL
-* **Backend & Systems:** RESTful APIs, WebSockets, System Architecture, Microservices
-* **Databases & Cache:** PostgreSQL, Supabase
-* **Runtimes & Tools:** Pyodide (Wasm), CodeMirror 6, Docker, Linux/Ubuntu, Git, Paystack API
+- **Languages:** Python, Go, JavaScript (ES6+), SQL
+- **Backend & Systems:** FastAPI, SQLAlchemy, Pydantic, RESTful APIs, WebSockets, WebRTC
+- **Databases & Infrastructure:** PostgreSQL, Oracle Cloud Infrastructure (OCI), Linux (Ubuntu), Nginx/Caddy, Git
+- **Frontend & Tools:** React, Pyodide (Wasm), Monaco/CodeMirror, Paystack API
 
 ---
 
 ### 🚀 Featured Work
 
-* 🛠️ **[Logixia Academy](https://logixia.com.ng)** — Interactive coding platform featuring real-time collaborative code editing and client-side Python execution (Pyodide).
-* 🐹 **[Gopher OS](https://go-learning-lab.vercel.app)** — Interactive Go learning lab engineered for Learn2Earn participants; scaled to 600+ peak active users.
-* 🏛️ **Osun Youth Affairs Portal** — Technical architectural upgrades and backend query refactoring for the official government platform.
-
----
-
-### 📊 GitHub Activity & Metrics
-
-![Taofeek's GitHub Stats](https://github-readme-stats.vercel.app/api?username=purecoderz&show_icons=true&theme=tokyonight&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=purecoderz&layout=compact&theme=tokyonight&hide=html,css)
+- 🛠️ **[Logixia Academy](https://logixia.com.ng)** *(Live Production — Private Repo)* — Interactive coding education platform built with **FastAPI**, **self-hosted PostgreSQL on OCI**, **WebSockets**, and **WebRTC**, featuring real-time collaborative classrooms, live audio, auto-grading, and client-side Python execution (Pyodide).
+- 🐹 **[Gopher OS](https://go-learning-lab.vercel.app)** — Interactive Go learning lab engineered for Learn2Earn participants; scaled to 600+ peak active users.
+- 🏛️ **Osun Youth Affairs Portal** — Managed platform development, architectural upgrades, and backend query refactoring for the official state portal (`osunyouthaffairs.com`).
 
 ---
 
 ### 📫 Connect With Me
 
-* 🌐 **Portfolio:** [purecoders.vercel.app](https://purecoders.vercel.app/)
-* 💼 **LinkedIn:** [linkedin.com/in/purecoders](https://linkedin.com/in/purecoders)
-* ✉️ **Email:** oyetunjiteelad@gmail.com
+- 🌐 **Portfolio:** [purecoders.vercel.app](https://purecoders.vercel.app/)
+- 💼 **LinkedIn:** [linkedin.com/in/purecoders](https://linkedin.com/in/purecoders)
+- ✉️ **Email:** oyetunjiteelad@gmail.com

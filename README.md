@@ -2,22 +2,22 @@
 
 **Backend Developer | Technical Educator | Founder @ Logixia Academy**
 
-I build reliable REST APIs, real-time WebSocket/WebRTC backends, and interactive developer tools using **Python (FastAPI)**, **PostgreSQL**, and **Go**. Focused on backend architecture, database design, self-hosted Linux infrastructure, and browser-based execution environments (Wasm/Pyodide).
+I build reliable REST APIs, real-time WebSocket backends, and interactive developer tools using **Python (FastAPI)**, **PostgreSQL**, and **Go**. Focused on backend architecture, database design, self-hosted Linux infrastructure, and browser-based execution environments (Wasm/Pyodide).
 
 ---
 
 ### 💻 Technical Stack
 
 - **Languages:** Python, Go, JavaScript (ES6+), SQL
-- **Backend & Systems:** FastAPI, SQLAlchemy, Pydantic, RESTful APIs, WebSockets, WebRTC
+- **Backend & Systems:** FastAPI, SQLAlchemy, Pydantic, RESTful APIs, WebSockets
 - **Databases & Infrastructure:** PostgreSQL, Oracle Cloud Infrastructure (OCI), Linux (Ubuntu), Nginx/Caddy, Git
-- **Frontend & Tools:** React, Pyodide (Wasm), Monaco/CodeMirror, Paystack API
+- **Frontend & Tools:** React, Pyodide (Wasm), Monaco/CodeMirror, MediaMTX, Paystack API
 
 ---
 
 ### 🚀 Featured Work
 
-- 🛠️ **[Logixia Academy](https://logixia.com.ng)** *(Live Production — Private Repo)* — Interactive coding education platform built with **FastAPI**, **self-hosted PostgreSQL on OCI**, **WebSockets**, and **WebRTC**, featuring real-time collaborative classrooms, live audio, auto-grading, and client-side Python execution (Pyodide).
+- 🛠️ **[Logixia Academy](https://logixia.com.ng)** *(Live Production — Private Repo)* — Interactive coding education platform built with **FastAPI**, **self-hosted PostgreSQL on OCI**, and **WebSockets**, featuring real-time collaborative classrooms, live audio streaming via **MediaMTX**, auto-grading, and client-side Python execution (Pyodide).
 - 🐹 **[Gopher OS](https://go-learning-lab.vercel.app)** — Interactive Go learning lab engineered for Learn2Earn participants; scaled to 600+ peak active users.
 - 🏛️ **Osun Youth Affairs Portal** — Managed platform development, architectural upgrades, and backend query refactoring for the official state portal (`osunyouthaffairs.com`).
 

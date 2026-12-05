@@ -9,9 +9,10 @@ I build reliable REST APIs, real-time WebSocket backends, and interactive develo
 ### 💻 Technical Stack
 
 - **Languages:** Python, Go, JavaScript (ES6+), SQL
-- **Backend & Systems:** FastAPI, SQLAlchemy, Pydantic, RESTful APIs, WebSockets
-- **Databases & Infrastructure:** PostgreSQL, Oracle Cloud Infrastructure (OCI), Linux (Ubuntu), Nginx/Caddy, Git
-- **Frontend & Tools:** React, Pyodide (Wasm), Monaco/CodeMirror, MediaMTX, Paystack API
+- **Backend & APIs:** FastAPI, SQLAlchemy, Pydantic, RESTful APIs, WebSockets, Rate Limiting, Idempotency
+- **Auth & Security:** JWT, Cookie & Session Auth, API Keys, RBAC, Password Hashing, Webhook Verification (HMAC)
+- **Databases & Infrastructure:** PostgreSQL, Oracle Cloud Infrastructure (OCI), Linux (Ubuntu), Caddy, Git
+- **Frontend & Integrations:** React, Pyodide (Wasm), Monaco/CodeMirror, MediaMTX, Paystack API
 
 ---
 
